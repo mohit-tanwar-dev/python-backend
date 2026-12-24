@@ -26,7 +26,7 @@ class Settings(BaseSettings):
     # --- Identity ---
     app_name: str = Field(default="python-backend", description="Human-readable service name.")
     app_env: str = Field(default="local", description="Deployment environment.")
-    debug: bool = Field(default=True, description="Enable verbose logs & error details.")
+    debug: bool = Field(default=False, description="Enable verbose logs & error details.")
 
     # --- Server ---
     host: str = Field(default="0.0.0.0", description="Bind host.")
